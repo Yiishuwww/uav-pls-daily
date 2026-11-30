@@ -2,7 +2,7 @@ window.UAV_PLS_DATA = {
   "meta": {
     "title": "UAV · PLS Radar",
     "subtitle": "物理层安全 × 无人机通信论文雷达",
-    "generatedAt": "2026-11-29T03:10:18.650Z",
+    "generatedAt": "2026-11-30T03:39:09.248Z",
     "timezone": "Asia/Shanghai",
     "lookbackDays": 90,
     "archiveDays": 400,
@@ -15,7 +15,7 @@ window.UAV_PLS_DATA = {
   },
   "stats": {
     "total": 81,
-    "last7Days": 2,
+    "last7Days": 3,
     "published": 52,
     "preprints": 29,
     "openAccess": 67,
@@ -27,10 +27,10 @@ window.UAV_PLS_DATA = {
       "ISAC/通感一体": 18,
       "轨迹/功率优化": 55,
       "窃听/安全中断": 38,
-      "保密速率": 31,
-      "资源优化": 22,
+      "保密速率": 30,
+      "资源优化": 21,
       "NOMA": 6,
-      "RIS/智能反射面": 22
+      "RIS/智能反射面": 21
     },
     "sourceCounts": {
       "OpenAlex": 64,
@@ -38,6 +38,15 @@ window.UAV_PLS_DATA = {
     }
   },
   "daily": [
+    {
+      "date": "2026-11-30",
+      "count": 1,
+      "publishedCount": 0,
+      "preprintCount": 1,
+      "picks": [
+        "p_8ea761b0"
+      ]
+    },
     {
       "date": "2026-11-29",
       "count": 1,
@@ -179,15 +188,15 @@ window.UAV_PLS_DATA = {
     },
     {
       "date": "2026-10-28",
-      "count": 17,
+      "count": 16,
       "publishedCount": 1,
-      "preprintCount": 16,
+      "preprintCount": 15,
       "picks": [
         "p_f5b07084",
         "p_f4106259",
         "p_7ed7abdf",
-        "p_b8bae920",
-        "p_99da1fb3"
+        "p_99da1fb3",
+        "p_ae2c550e"
       ]
     },
     {
@@ -218,7 +227,7 @@ window.UAV_PLS_DATA = {
         "Lei Ni"
       ],
       "publishedAt": "2026-11-27",
-      "updatedAt": "2026-11-28",
+      "updatedAt": "2026-11-29",
       "source": "OpenAlex",
       "sources": [
         "OpenAlex"
@@ -246,8 +255,51 @@ window.UAV_PLS_DATA = {
       "summaryZh": "自动导读：围绕《Joint Beamforming and Dual-UAV Trajectory Optimization for Friendly-Jamming-Assisted Covert Communications in...》所述无人机通信场景，重点关注隐蔽通信、主动干扰、ISAC/通感一体展开。摘要提供了系统模型、优化方法与安全性能分析线索。建议重点阅读系统假设、威胁模型、优化算法与性能界。",
       "reason": "标题命中无人机主题；标题命中物理层安全核心主题；摘要形成多重安全证据；涉及物理层安全、无人机通信、隐蔽通信；正式发表记录",
       "firstSeenAt": "2026-11-29T03:10:18.650Z",
-      "lastSeenAt": "2026-11-29T03:10:18.650Z",
-      "firstSeenDate": "2026-11-29"
+      "lastSeenAt": "2026-11-30T03:39:09.248Z",
+      "firstSeenDate": "2026-11-29",
+      "persisted": true
+    },
+    {
+      "id": "p_8ea761b0",
+      "title": "Fluid Antenna-Enabled Secure UAV Communication Systems Under Uncertain Eavesdropper Locations",
+      "abstract": "Conventional uncrewed aerial vehicle (UAV)-enabled secure communication systems generally rely on fixed-position antennas (FPAs), which limit antenna-level spatial reconfigurability and the available degrees of freedom (DoFs) for physical-layer security (PLS) enhancement. To address this limitation, we investigate a fluid antenna (FA)-enabled UAV secure communication system in the presence of an eavesdropper whose exact location is unknown but confined to a prescribed uncertainty region. We adopt a Rician fading model to characterize the line-of-sight (LoS) and non-line-of-sight (NLoS) components of the air-to-ground (A2G) channels. Accounting for the transmission time consumed by FA reconfiguration, we formulate an expected accumulated secrecy throughput maximization problem by jointly optimizing the UAV trajectory, transmit beamforming, and FA positions over a finite mission period. To handle the eavesdropper location uncertainty, we adopt a sampling-based robust design that considers the worst-case accumulated eavesdropping throughput over a finite set of candidate locations. To address the resulting non-convex optimization problem, we develop an alternating optimization (AO)-based algorithm to obtain a high-quality suboptimal solution. We further discuss the algorithm initialization and analyze its convergence behavior and computational complexity. Simulation results demonstrate that the proposed joint design achieves higher accumulated secrecy throughput than the considered benchmark schemes, highlighting the benefits of coordinating UAV mobility with FA position reconfiguration for secure aerial communications.",
+      "authors": [
+        "Wenchao Liu",
+        "Weijie Yuan",
+        "Jun Wu",
+        "Xuhui Zhang",
+        "Jinke Ren",
+        "Changsheng You"
+      ],
+      "publishedAt": "2026-11-26",
+      "updatedAt": "2026-11-26",
+      "source": "arXiv",
+      "sources": [
+        "arXiv"
+      ],
+      "sourceType": "preprint",
+      "venue": "arXiv",
+      "primaryCategory": "eess.SP",
+      "arxivId": "2611.35898",
+      "doi": "",
+      "url": "https://arxiv.org/abs/2611.35898v1",
+      "openAccessUrl": "https://arxiv.org/abs/2611.35898v1",
+      "citations": 0,
+      "isPreprint": true,
+      "isOpenAccess": true,
+      "accepted": true,
+      "score": 16,
+      "tags": [
+        "物理层安全",
+        "无人机通信",
+        "轨迹/功率优化",
+        "窃听/安全中断"
+      ],
+      "summaryZh": "自动导读：围绕《Fluid Antenna-Enabled Secure UAV Communication Systems Under Uncertain Eavesdropper Locations》所述无人机通信场景，重点关注轨迹/功率优化、窃听/安全中断展开。摘要提供了系统模型、优化方法与安全性能分析线索。建议重点阅读系统假设、威胁模型、优化算法与性能界。",
+      "reason": "标题命中无人机主题；标题命中物理层安全核心主题；摘要形成多重安全证据；涉及物理层安全、无人机通信、轨迹/功率优化",
+      "firstSeenAt": "2026-11-30T03:39:09.248Z",
+      "firstSeenDate": "2026-11-30",
+      "lastSeenAt": "2026-11-30T03:39:09.248Z"
     },
     {
       "id": "p_341c80ab",
@@ -288,7 +340,7 @@ window.UAV_PLS_DATA = {
       "reason": "标题命中物理层安全核心主题；涉及物理层安全、无人机通信、ISAC/通感一体",
       "firstSeenAt": "2026-11-25T04:59:12.239Z",
       "firstSeenDate": "2026-11-25",
-      "lastSeenAt": "2026-11-29T03:10:18.650Z",
+      "lastSeenAt": "2026-11-30T03:39:09.248Z",
       "persisted": true
     },
     {
@@ -328,7 +380,7 @@ window.UAV_PLS_DATA = {
       "summaryZh": "自动导读：围绕《Secrecy performance analysis of UAV relay‑aided fluid antenna systems》所述无人机通信场景，重点关注保密速率、窃听/安全中断展开。摘要提供了系统模型、优化方法与安全性能分析线索。建议重点阅读系统假设、威胁模型、优化算法与性能界。",
       "reason": "标题命中无人机主题；标题命中物理层安全核心主题；摘要形成多重安全证据；涉及物理层安全、无人机通信、保密速率；正式发表记录",
       "firstSeenAt": "2026-11-20T03:40:08.366Z",
-      "lastSeenAt": "2026-11-29T03:10:18.650Z",
+      "lastSeenAt": "2026-11-30T03:39:09.248Z",
       "firstSeenDate": "2026-11-20",
       "persisted": true
     },
@@ -370,7 +422,7 @@ window.UAV_PLS_DATA = {
       "summaryZh": "自动导读：围绕《Performance Analysis of Covert Communications in Dual-UAV Systems with Colluding Wardens》所述无人机通信场景，重点关注隐蔽通信、主动干扰、轨迹/功率优化展开。摘要提供了系统模型、优化方法与安全性能分析线索。建议重点阅读系统假设、威胁模型、优化算法与性能界。",
       "reason": "标题命中无人机主题；标题命中物理层安全核心主题；摘要形成多重安全证据；涉及物理层安全、无人机通信、隐蔽通信；正式发表记录",
       "firstSeenAt": "2026-11-18T03:47:42.909Z",
-      "lastSeenAt": "2026-11-29T03:10:18.650Z",
+      "lastSeenAt": "2026-11-30T03:39:09.248Z",
       "firstSeenDate": "2026-11-18",
       "persisted": true
     },
@@ -415,7 +467,7 @@ window.UAV_PLS_DATA = {
       "reason": "标题命中无人机主题；标题命中物理层安全核心主题；摘要形成多重安全证据；涉及物理层安全、无人机通信、隐蔽通信；正式发表记录",
       "firstSeenAt": "2026-11-13T23:12:11.694Z",
       "firstSeenDate": "2026-11-14",
-      "lastSeenAt": "2026-11-29T03:10:18.650Z",
+      "lastSeenAt": "2026-11-30T03:39:09.248Z",
       "persisted": true
     },
     {
@@ -455,7 +507,7 @@ window.UAV_PLS_DATA = {
       "reason": "标题命中无人机主题；摘要形成多重安全证据；涉及物理层安全、无人机通信、保密速率；正式发表记录",
       "firstSeenAt": "2026-11-13T23:12:11.694Z",
       "firstSeenDate": "2026-11-14",
-      "lastSeenAt": "2026-11-29T03:10:18.650Z",
+      "lastSeenAt": "2026-11-30T03:39:09.248Z",
       "persisted": true
     },
     {
@@ -496,7 +548,7 @@ window.UAV_PLS_DATA = {
       "summaryZh": "自动导读：围绕《Secrecy Capacity Maximization in UAV-Assisted RSMA Systems with Mobile Users Using Multi-agent Deep Reinforce...》所述无人机通信场景，重点关注保密速率展开。当前来源未提供摘要，建议通过原文进一步核验研究问题与结论。建议重点阅读系统假设、威胁模型、优化算法与性能界。",
       "reason": "标题命中无人机主题；标题命中物理层安全核心主题；涉及物理层安全、无人机通信、保密速率；正式发表记录",
       "firstSeenAt": "2026-11-12T23:14:01.250Z",
-      "lastSeenAt": "2026-11-29T03:10:18.650Z",
+      "lastSeenAt": "2026-11-30T03:39:09.248Z",
       "firstSeenDate": "2026-11-13",
       "persisted": true
     },
@@ -538,7 +590,7 @@ window.UAV_PLS_DATA = {
       "reason": "标题命中无人机主题；摘要形成多重安全证据；涉及物理层安全、无人机通信、保密速率",
       "firstSeenAt": "2026-11-13T23:12:11.694Z",
       "firstSeenDate": "2026-11-14",
-      "lastSeenAt": "2026-11-29T03:10:18.650Z",
+      "lastSeenAt": "2026-11-30T03:39:09.248Z",
       "persisted": true
     },
     {
@@ -583,7 +635,7 @@ window.UAV_PLS_DATA = {
       "reason": "标题命中无人机主题；标题命中物理层安全核心主题；摘要形成多重安全证据；涉及物理层安全、无人机通信、保密速率；正式发表记录",
       "firstSeenAt": "2026-11-10T23:10:24.248Z",
       "firstSeenDate": "2026-11-11",
-      "lastSeenAt": "2026-11-29T03:10:18.650Z",
+      "lastSeenAt": "2026-11-30T03:39:09.248Z",
       "persisted": true
     },
     {
@@ -622,7 +674,7 @@ window.UAV_PLS_DATA = {
       "summaryZh": "自动导读：围绕《An unmanned aerial vehicle-carried RIS covert communication mechanism》所述无人机通信场景，重点关注隐蔽通信、RIS/智能反射面展开。当前来源未提供摘要，建议通过原文进一步核验研究问题与结论。建议重点阅读系统假设、威胁模型、优化算法与性能界。",
       "reason": "标题命中无人机主题；标题命中物理层安全核心主题；涉及物理层安全、无人机通信、隐蔽通信；正式发表记录",
       "firstSeenAt": "2026-11-07T23:05:04.896Z",
-      "lastSeenAt": "2026-11-29T03:10:18.650Z",
+      "lastSeenAt": "2026-11-30T03:39:09.248Z",
       "firstSeenDate": "2026-11-08",
       "persisted": true
     },
@@ -663,7 +715,7 @@ window.UAV_PLS_DATA = {
       "summaryZh": "自动导读：围绕《Three-Timescale Covert Communications for Fluid Antenna Empowered Low-Altitude ISAC Systems》所述无人机通信场景，重点关注隐蔽通信、ISAC/通感一体展开。当前来源未提供摘要，建议通过原文进一步核验研究问题与结论。建议重点阅读系统假设、威胁模型、优化算法与性能界。",
       "reason": "标题命中无人机主题；标题命中物理层安全核心主题；涉及物理层安全、无人机通信、隐蔽通信；正式发表记录",
       "firstSeenAt": "2026-11-08T23:05:43.872Z",
-      "lastSeenAt": "2026-11-29T03:10:18.650Z",
+      "lastSeenAt": "2026-11-30T03:39:09.248Z",
       "firstSeenDate": "2026-11-09",
       "persisted": true
     },
@@ -678,7 +730,7 @@ window.UAV_PLS_DATA = {
         "Xiaohui Lin"
       ],
       "publishedAt": "2026-11-01",
-      "updatedAt": "2026-11-26",
+      "updatedAt": "2026-11-29",
       "source": "OpenAlex",
       "sources": [
         "OpenAlex"
@@ -706,7 +758,7 @@ window.UAV_PLS_DATA = {
       "reason": "标题命中无人机主题；摘要形成多重安全证据；涉及物理层安全、无人机通信、保密速率；正式发表记录",
       "firstSeenAt": "2026-11-07T23:05:04.896Z",
       "firstSeenDate": "2026-11-08",
-      "lastSeenAt": "2026-11-29T03:10:18.650Z",
+      "lastSeenAt": "2026-11-30T03:39:09.248Z",
       "persisted": true
     },
     {
@@ -747,7 +799,7 @@ window.UAV_PLS_DATA = {
       "summaryZh": "自动导读：围绕《Joint Communication and Computation Optimization for Secure UAV Relay-MEC With Friendly Jamming》所述无人机通信场景，重点关注主动干扰、轨迹/功率优化展开。当前来源未提供摘要，建议通过原文进一步核验研究问题与结论。建议重点阅读系统假设、威胁模型、优化算法与性能界。",
       "reason": "标题命中无人机主题；标题命中物理层安全核心主题；涉及物理层安全、无人机通信、主动干扰；正式发表记录",
       "firstSeenAt": "2026-11-04T23:14:33.954Z",
-      "lastSeenAt": "2026-11-29T03:10:18.650Z",
+      "lastSeenAt": "2026-11-30T03:39:09.248Z",
       "firstSeenDate": "2026-11-05",
       "persisted": true
     },
@@ -763,7 +815,7 @@ window.UAV_PLS_DATA = {
         "Chao Zhang"
       ],
       "publishedAt": "2026-11-01",
-      "updatedAt": "2026-11-26",
+      "updatedAt": "2026-11-29",
       "source": "OpenAlex",
       "sources": [
         "OpenAlex"
@@ -788,7 +840,7 @@ window.UAV_PLS_DATA = {
       "reason": "标题命中无人机主题；标题命中物理层安全核心主题；正式发表记录",
       "firstSeenAt": "2026-11-20T03:40:08.366Z",
       "firstSeenDate": "2026-11-20",
-      "lastSeenAt": "2026-11-29T03:10:18.650Z",
+      "lastSeenAt": "2026-11-30T03:39:09.248Z",
       "persisted": true
     },
     {
@@ -836,7 +888,7 @@ window.UAV_PLS_DATA = {
       "reason": "标题命中无人机主题；摘要形成多重安全证据；涉及物理层安全、无人机通信、保密速率",
       "firstSeenAt": "2026-10-30T23:05:07.826Z",
       "firstSeenDate": "2026-10-31",
-      "lastSeenAt": "2026-11-29T03:10:18.650Z",
+      "lastSeenAt": "2026-11-30T03:39:09.248Z",
       "persisted": true
     },
     {
@@ -874,7 +926,7 @@ window.UAV_PLS_DATA = {
       "summaryZh": "自动导读：围绕《Enhancing physical layer security for UAV-assisted satellite-vehicle communication network》所述无人机通信场景展开。当前来源未提供摘要，建议通过原文进一步核验研究问题与结论。建议重点阅读系统假设、威胁模型、优化算法与性能界。",
       "reason": "标题命中无人机主题；标题命中物理层安全核心主题；正式发表记录",
       "firstSeenAt": "2026-10-26T14:24:43.453Z",
-      "lastSeenAt": "2026-11-29T03:10:18.650Z",
+      "lastSeenAt": "2026-11-30T03:39:09.248Z",
       "firstSeenDate": "2026-10-26",
       "persisted": true
     },
@@ -919,7 +971,7 @@ window.UAV_PLS_DATA = {
       "reason": "标题命中无人机主题；标题命中物理层安全核心主题；摘要形成多重安全证据；涉及物理层安全、无人机通信、隐蔽通信",
       "firstSeenAt": "2026-11-03T23:14:36.738Z",
       "firstSeenDate": "2026-11-04",
-      "lastSeenAt": "2026-11-29T03:10:18.650Z",
+      "lastSeenAt": "2026-11-30T03:39:09.248Z",
       "persisted": true
     },
     {
@@ -961,7 +1013,7 @@ window.UAV_PLS_DATA = {
       "reason": "标题命中无人机主题；摘要形成多重安全证据；涉及物理层安全、无人机通信、隐蔽通信",
       "firstSeenAt": "2026-10-26T14:24:43.453Z",
       "firstSeenDate": "2026-10-26",
-      "lastSeenAt": "2026-11-29T03:10:18.650Z",
+      "lastSeenAt": "2026-11-30T03:39:09.248Z",
       "persisted": true
     },
     {
@@ -999,7 +1051,7 @@ window.UAV_PLS_DATA = {
       "reason": "标题命中无人机主题；摘要形成多重安全证据；涉及物理层安全、无人机通信、NOMA；正式发表记录",
       "firstSeenAt": "2026-10-26T14:29:38.473Z",
       "firstSeenDate": "2026-10-26",
-      "lastSeenAt": "2026-11-29T03:10:18.650Z",
+      "lastSeenAt": "2026-11-30T03:39:09.248Z",
       "persisted": true
     },
     {
@@ -1035,7 +1087,7 @@ window.UAV_PLS_DATA = {
       "summaryZh": "自动导读：围绕《Covert communication and secure transmission of unmanned aerial vehicles assisted by intelligent reflective s...》所述无人机通信场景，重点关注隐蔽通信展开。当前来源未提供摘要，建议通过原文进一步核验研究问题与结论。建议重点阅读系统假设、威胁模型、优化算法与性能界。",
       "reason": "标题命中无人机主题；标题命中物理层安全核心主题；涉及物理层安全、无人机通信、隐蔽通信；正式发表记录",
       "firstSeenAt": "2026-10-26T14:24:43.453Z",
-      "lastSeenAt": "2026-11-29T03:10:18.650Z",
+      "lastSeenAt": "2026-11-30T03:39:09.248Z",
       "firstSeenDate": "2026-10-26",
       "persisted": true
     },
@@ -1079,7 +1131,7 @@ window.UAV_PLS_DATA = {
       "reason": "标题命中无人机主题；摘要形成多重安全证据；涉及物理层安全、无人机通信、保密速率；正式发表记录",
       "firstSeenAt": "2026-10-26T14:29:38.473Z",
       "firstSeenDate": "2026-10-26",
-      "lastSeenAt": "2026-11-29T03:10:18.650Z",
+      "lastSeenAt": "2026-11-30T03:39:09.248Z",
       "persisted": true
     },
     {
@@ -1125,7 +1177,7 @@ window.UAV_PLS_DATA = {
       "reason": "标题命中无人机主题；标题命中物理层安全核心主题；摘要形成多重安全证据；涉及物理层安全、无人机通信、资源优化；正式发表记录",
       "firstSeenAt": "2026-10-26T14:24:43.453Z",
       "firstSeenDate": "2026-10-26",
-      "lastSeenAt": "2026-11-29T03:10:18.650Z",
+      "lastSeenAt": "2026-11-30T03:39:09.248Z",
       "persisted": true
     },
     {
@@ -1167,7 +1219,7 @@ window.UAV_PLS_DATA = {
       "summaryZh": "自动导读：围绕《UAV-IRS-Assisted D2D Covert Communications With Multiple Eavesdroppers》所述无人机通信场景，重点关注隐蔽通信、RIS/智能反射面、窃听/安全中断展开。当前来源未提供摘要，建议通过原文进一步核验研究问题与结论。建议重点阅读系统假设、威胁模型、优化算法与性能界。",
       "reason": "标题命中无人机主题；标题命中物理层安全核心主题；摘要形成多重安全证据；涉及物理层安全、无人机通信、隐蔽通信；正式发表记录",
       "firstSeenAt": "2026-10-26T14:24:43.453Z",
-      "lastSeenAt": "2026-11-29T03:10:18.650Z",
+      "lastSeenAt": "2026-11-30T03:39:09.248Z",
       "firstSeenDate": "2026-10-26",
       "persisted": true
     },
@@ -1214,7 +1266,7 @@ window.UAV_PLS_DATA = {
       "summaryZh": "自动导读：围绕《Beamforming and Trajectory Optimization for Aerial RIS-Aided Secure ISAC via Model Predictive Control》所述无人机通信场景，重点关注保密速率、RIS/智能反射面、ISAC/通感一体展开。摘要提供了系统模型、优化方法与安全性能分析线索。建议重点阅读系统假设、威胁模型、优化算法与性能界。",
       "reason": "摘要形成多重安全证据；涉及物理层安全、无人机通信、保密速率",
       "firstSeenAt": "2026-10-26T14:24:43.453Z",
-      "lastSeenAt": "2026-11-29T03:10:18.650Z",
+      "lastSeenAt": "2026-11-30T03:39:09.248Z",
       "firstSeenDate": "2026-10-26",
       "persisted": true
     },
@@ -1258,7 +1310,7 @@ window.UAV_PLS_DATA = {
       "reason": "标题命中无人机主题；摘要形成多重安全证据；涉及物理层安全、无人机通信、保密速率；正式发表记录",
       "firstSeenAt": "2026-11-21T03:23:37.196Z",
       "firstSeenDate": "2026-11-21",
-      "lastSeenAt": "2026-11-29T03:10:18.650Z",
+      "lastSeenAt": "2026-11-30T03:39:09.248Z",
       "persisted": true
     },
     {
@@ -1301,7 +1353,7 @@ window.UAV_PLS_DATA = {
       "reason": "标题命中无人机主题；标题命中物理层安全核心主题；摘要形成多重安全证据；涉及物理层安全、无人机通信、隐蔽通信",
       "firstSeenAt": "2026-10-26T14:24:43.453Z",
       "firstSeenDate": "2026-10-26",
-      "lastSeenAt": "2026-11-29T03:10:18.650Z",
+      "lastSeenAt": "2026-11-30T03:39:09.248Z",
       "persisted": true
     },
     {
@@ -1313,7 +1365,7 @@ window.UAV_PLS_DATA = {
         "Parul Arora"
       ],
       "publishedAt": "2026-10-01",
-      "updatedAt": "2026-11-25",
+      "updatedAt": "2026-11-29",
       "source": "OpenAlex",
       "sources": [
         "OpenAlex"
@@ -1340,14 +1392,14 @@ window.UAV_PLS_DATA = {
       "summaryZh": "自动导读：围绕《Eavesdropping Mitigation in RSMA Networks using Latent Space Modification in cGAN Models》所述无人机通信场景，重点关注保密速率、主动干扰、窃听/安全中断展开。摘要提供了系统模型、优化方法与安全性能分析线索。建议重点阅读系统假设、威胁模型、优化算法与性能界。",
       "reason": "标题命中物理层安全核心主题；摘要形成多重安全证据；涉及物理层安全、无人机通信、保密速率；正式发表记录",
       "firstSeenAt": "2026-10-26T14:24:43.453Z",
-      "lastSeenAt": "2026-11-29T03:10:18.650Z",
+      "lastSeenAt": "2026-11-30T03:39:09.248Z",
       "firstSeenDate": "2026-10-26",
       "persisted": true
     },
     {
       "id": "p_2059eb2c",
       "title": "High Security Chaotic Encryption-based Visible Light Transmission System for UAVs",
-      "abstract": "ObjectiveThe fast development of Unmanned Aerial Vehicle (UAV) systems has raised urgent demands for robust, confidential wireless data links, which has become a core research frontier in modern communications. To address the high-throughput and physical-layer security requirements of integrated air-ground networks, this work develops a Visible Light Communication (VLC) architecture tailored for UAV platforms that balances the transmission rate and information confidentiality.MethodsWe propose a secure transmission framework based on two-dimensional Chaotic Encryption Orthogonal Frequency Division Multiplexing Differential Chaos Shift Keying (CE-OFDM-DCSK). Raw user bitstreams are first mapped into two-dimensional matrices and scrambled by a 2D chaotic module. This twofold permutation exploits frequency diversity gains while reinforcing transmission secrecy. The scrambled data are subsequently modulated via a hybrid Differential Chaos Shift Keying (DCSK) and Orthogonal Frequency Division Multiplexing (OFDM) scheme to strengthen anti-interference capability. The corresponding inverse decryption and demodulation operations are implemented at the receiver side to reconstruct the original information sequence.ResultsNumerical simulations are conducted across three typical channel environments: Additive White Gaussian Noise (AWGN), multipath Rayleigh fading, and multipath VLC channels. The results demonstrate that the proposed architecture achieves stable data delivery under diverse harsh channel conditions, and outperforms mainstream benchmark systems in physical-layer security with a notable margin.ConclusionThe introduced CE-OFDM-DCSK framework embeds two-dimensional chaotic scrambling into multicarrier signal waveforms. By using frequency diversity to guarantee reliable transmission and integrating chaotic randomness for encryption, the system shows godd anti-eavesdropping performance. This work provides a viable technical solution for constructing high-reliability, secure integrated air-ground UAV visible light communication networks.",
+      "abstract": "Objective The fast development of Unmanned Aerial Vehicle (UAV) systems has raised urgent demands for robust, confidential wireless data links, which has become a core research frontier in modern communications. To address the high-throughput and physical-layer security requirements of integrated air-ground networks, this work develops a Visible Light Communication (VLC) architecture tailored for UAV platforms that balances the transmission rate and information confidentiality. Methods We propose a secure transmission framework based on two-dimensional Chaotic Encryption Orthogonal Frequency Division Multiplexing Differential Chaos Shift Keying (CE-OFDM-DCSK). Raw user bitstreams are first mapped into two-dimensional matrices and scrambled by a 2D chaotic module. This twofold permutation exploits frequency diversity gains while reinforcing transmission secrecy. The scrambled data are subsequently modulated via a hybrid Differential Chaos Shift Keying (DCSK) and Orthogonal Frequency Division Multiplexing (OFDM) scheme to strengthen anti-interference capability. The corresponding inverse decryption and demodulation operations are implemented at the receiver side to reconstruct the original information sequence. Results Numerical simulations are conducted across three typical channel environments: Additive White Gaussian Noise (AWGN), multipath Rayleigh fading, and multipath VLC channels. The results demonstrate that the proposed architecture achieves stable data delivery under diverse harsh channel conditions, and outperforms mainstream benchmark systems in physical-layer security with a notable margin. Conclusion The introduced CE-OFDM-DCSK framework embeds two-dimensional chaotic scrambling into multicarrier signal waveforms. By using frequency diversity to guarantee reliable transmission and integrating chaotic randomness for encryption, the system shows godd anti-eavesdropping performance. This work provides a viable technical solution for constructing high-reliability, secure integrated air-ground UAV visible light communication networks.",
       "authors": [
         "Junyu Xia",
         "Jieming He",
@@ -1357,7 +1409,7 @@ window.UAV_PLS_DATA = {
         "ZHANG Lin"
       ],
       "publishedAt": "2026-10-01",
-      "updatedAt": "2026-11-26",
+      "updatedAt": "2026-11-29",
       "source": "OpenAlex",
       "sources": [
         "OpenAlex"
@@ -1381,7 +1433,7 @@ window.UAV_PLS_DATA = {
       "summaryZh": "自动导读：围绕《High Security Chaotic Encryption-based Visible Light Transmission System for UAVs》所述无人机通信场景展开。摘要提供了系统模型、优化方法与安全性能分析线索。建议重点阅读系统假设、威胁模型、优化算法与性能界。",
       "reason": "标题命中无人机主题；摘要形成多重安全证据；正式发表记录",
       "firstSeenAt": "2026-10-27T23:02:27.372Z",
-      "lastSeenAt": "2026-11-29T03:10:18.650Z",
+      "lastSeenAt": "2026-11-30T03:39:09.248Z",
       "firstSeenDate": "2026-10-28",
       "persisted": true
     },
@@ -1423,7 +1475,7 @@ window.UAV_PLS_DATA = {
       "summaryZh": "自动导读：围绕《ARCTAN: Arbitrary RF Containment Using Tactical Aerial Networks and Differentiable Ray Tracing》所述无人机通信场景，重点关注主动干扰、轨迹/功率优化、窃听/安全中断展开。摘要提供了系统模型、优化方法与安全性能分析线索。建议重点阅读系统假设、威胁模型、优化算法与性能界。",
       "reason": "标题命中无人机主题；摘要形成多重安全证据；涉及物理层安全、无人机通信、主动干扰",
       "firstSeenAt": "2026-10-26T14:24:43.453Z",
-      "lastSeenAt": "2026-11-29T03:10:18.650Z",
+      "lastSeenAt": "2026-11-30T03:39:09.248Z",
       "firstSeenDate": "2026-10-26",
       "persisted": true
     },
@@ -1467,7 +1519,7 @@ window.UAV_PLS_DATA = {
       "summaryZh": "自动导读：围绕《Poster: Secrecy rate analysis of RIS-assisted UAV networks using DDQN Network》所述无人机通信场景，重点关注保密速率、RIS/智能反射面、轨迹/功率优化展开。摘要提供了系统模型、优化方法与安全性能分析线索。建议重点阅读系统假设、威胁模型、优化算法与性能界。",
       "reason": "标题命中无人机主题；标题命中物理层安全核心主题；摘要形成多重安全证据；涉及物理层安全、无人机通信、保密速率；正式发表记录",
       "firstSeenAt": "2026-10-26T14:29:38.473Z",
-      "lastSeenAt": "2026-11-29T03:10:18.650Z",
+      "lastSeenAt": "2026-11-30T03:39:09.248Z",
       "firstSeenDate": "2026-10-26",
       "persisted": true
     },
@@ -1512,7 +1564,7 @@ window.UAV_PLS_DATA = {
       "reason": "标题命中无人机主题；摘要形成多重安全证据；涉及物理层安全、无人机通信、隐蔽通信；正式发表记录",
       "firstSeenAt": "2026-11-21T03:23:37.196Z",
       "firstSeenDate": "2026-11-21",
-      "lastSeenAt": "2026-11-29T03:10:18.650Z",
+      "lastSeenAt": "2026-11-30T03:39:09.248Z",
       "persisted": true
     },
     {
@@ -1551,7 +1603,7 @@ window.UAV_PLS_DATA = {
       "summaryZh": "自动导读：围绕《Three-dimensional trajectory optimization for UAV covert communications under imperfect SIC》所述无人机通信场景，重点关注隐蔽通信、轨迹/功率优化展开。当前来源未提供摘要，建议通过原文进一步核验研究问题与结论。建议重点阅读系统假设、威胁模型、优化算法与性能界。",
       "reason": "标题命中无人机主题；标题命中物理层安全核心主题；涉及物理层安全、无人机通信、隐蔽通信；正式发表记录",
       "firstSeenAt": "2026-10-26T14:24:43.453Z",
-      "lastSeenAt": "2026-11-29T03:10:18.650Z",
+      "lastSeenAt": "2026-11-30T03:39:09.248Z",
       "firstSeenDate": "2026-10-26",
       "persisted": true
     },
@@ -1597,7 +1649,7 @@ window.UAV_PLS_DATA = {
       "summaryZh": "自动导读：围绕《RIS-Assisted Secure ISAC: Fundamentals, Applications, and Future Directions》所述无人机通信场景，重点关注保密速率、RIS/智能反射面、ISAC/通感一体展开。摘要提供了系统模型、优化方法与安全性能分析线索。建议重点阅读系统假设、威胁模型、优化算法与性能界。",
       "reason": "摘要形成多重安全证据；涉及物理层安全、无人机通信、保密速率",
       "firstSeenAt": "2026-10-26T14:24:43.453Z",
-      "lastSeenAt": "2026-11-29T03:10:18.650Z",
+      "lastSeenAt": "2026-11-30T03:39:09.248Z",
       "firstSeenDate": "2026-10-26",
       "persisted": true
     },
@@ -1636,7 +1688,7 @@ window.UAV_PLS_DATA = {
       "summaryZh": "自动导读：围绕《FGM copula-based analysis of physical layer security in UAV wiretap channels with correlated Rician coefficients》所述无人机通信场景，重点关注保密速率、窃听/安全中断展开。摘要提供了系统模型、优化方法与安全性能分析线索。建议重点阅读系统假设、威胁模型、优化算法与性能界。",
       "reason": "标题命中无人机主题；标题命中物理层安全核心主题；摘要形成多重安全证据；涉及物理层安全、无人机通信、保密速率；正式发表记录",
       "firstSeenAt": "2026-10-26T14:24:43.453Z",
-      "lastSeenAt": "2026-11-29T03:10:18.650Z",
+      "lastSeenAt": "2026-11-30T03:39:09.248Z",
       "firstSeenDate": "2026-10-26",
       "persisted": true
     },
@@ -1679,7 +1731,7 @@ window.UAV_PLS_DATA = {
       "summaryZh": "自动导读：围绕《A Multicast Strategy for Efficiency Enhancement in UAV-Enabled Covert Wireless Communication Systems》所述无人机通信场景，重点关注隐蔽通信展开。摘要提供了系统模型、优化方法与安全性能分析线索。建议重点阅读系统假设、威胁模型、优化算法与性能界。",
       "reason": "标题命中无人机主题；摘要形成多重安全证据；涉及物理层安全、无人机通信、隐蔽通信；正式发表记录",
       "firstSeenAt": "2026-11-21T03:23:37.196Z",
-      "lastSeenAt": "2026-11-29T03:10:18.650Z",
+      "lastSeenAt": "2026-11-30T03:39:09.248Z",
       "firstSeenDate": "2026-11-21",
       "persisted": true
     },
@@ -1717,7 +1769,7 @@ window.UAV_PLS_DATA = {
       "reason": "标题命中无人机主题；标题命中物理层安全核心主题；摘要形成多重安全证据；涉及物理层安全、无人机通信、主动干扰；正式发表记录",
       "firstSeenAt": "2026-10-26T14:24:43.453Z",
       "firstSeenDate": "2026-10-26",
-      "lastSeenAt": "2026-11-29T03:10:18.650Z",
+      "lastSeenAt": "2026-11-30T03:39:09.248Z",
       "persisted": true
     },
     {
@@ -1759,7 +1811,7 @@ window.UAV_PLS_DATA = {
       "summaryZh": "自动导读：围绕《Safeguarding UAV-ISAC networks: Robust covert communications against multiple wardens with location uncertainty》所述无人机通信场景，重点关注隐蔽通信、ISAC/通感一体展开。当前来源未提供摘要，建议通过原文进一步核验研究问题与结论。建议重点阅读系统假设、威胁模型、优化算法与性能界。",
       "reason": "标题命中无人机主题；标题命中物理层安全核心主题；涉及物理层安全、无人机通信、隐蔽通信；正式发表记录",
       "firstSeenAt": "2026-10-26T14:24:43.453Z",
-      "lastSeenAt": "2026-11-29T03:10:18.650Z",
+      "lastSeenAt": "2026-11-30T03:39:09.248Z",
       "firstSeenDate": "2026-10-26",
       "persisted": true
     },
@@ -1804,7 +1856,7 @@ window.UAV_PLS_DATA = {
       "reason": "标题命中无人机主题；摘要形成多重安全证据；涉及物理层安全、无人机通信、RIS/智能反射面；正式发表记录",
       "firstSeenAt": "2026-10-26T14:29:38.473Z",
       "firstSeenDate": "2026-10-26",
-      "lastSeenAt": "2026-11-29T03:10:18.650Z",
+      "lastSeenAt": "2026-11-30T03:39:09.248Z",
       "persisted": true
     },
     {
@@ -1846,7 +1898,7 @@ window.UAV_PLS_DATA = {
       "summaryZh": "自动导读：围绕《Multi-Beam Cooperative Time-Varying Directional Modulation for Secure Satellite Downlink Transmission to UAV ...》所述无人机通信场景，重点关注保密速率、轨迹/功率优化展开。摘要提供了系统模型、优化方法与安全性能分析线索。建议重点阅读系统假设、威胁模型、优化算法与性能界。",
       "reason": "标题命中无人机主题；摘要形成多重安全证据；涉及物理层安全、无人机通信、保密速率；正式发表记录",
       "firstSeenAt": "2026-10-26T14:29:38.473Z",
-      "lastSeenAt": "2026-11-29T03:10:18.650Z",
+      "lastSeenAt": "2026-11-30T03:39:09.248Z",
       "firstSeenDate": "2026-10-26",
       "persisted": true
     },
@@ -1891,7 +1943,7 @@ window.UAV_PLS_DATA = {
       "reason": "标题命中无人机主题；标题命中物理层安全核心主题；摘要形成多重安全证据；涉及物理层安全、无人机通信、主动干扰；正式发表记录",
       "firstSeenAt": "2026-11-07T23:05:04.896Z",
       "firstSeenDate": "2026-11-08",
-      "lastSeenAt": "2026-11-29T03:10:18.650Z",
+      "lastSeenAt": "2026-11-30T03:39:09.248Z",
       "persisted": true
     },
     {
@@ -1935,7 +1987,7 @@ window.UAV_PLS_DATA = {
       "reason": "标题命中无人机主题；标题命中物理层安全核心主题；摘要形成多重安全证据；涉及物理层安全、无人机通信、保密速率；正式发表记录",
       "firstSeenAt": "2026-10-26T14:24:43.453Z",
       "firstSeenDate": "2026-10-26",
-      "lastSeenAt": "2026-11-29T03:10:18.650Z",
+      "lastSeenAt": "2026-11-30T03:39:09.248Z",
       "persisted": true
     },
     {
@@ -1976,7 +2028,7 @@ window.UAV_PLS_DATA = {
       "summaryZh": "自动导读：围绕《Enhancing UAV Trajectory and Communications Through Vision-Inertial Tracking》所述无人机通信场景，重点关注资源优化、轨迹/功率优化展开。摘要提供了系统模型、优化方法与安全性能分析线索。建议重点阅读系统假设、威胁模型、优化算法与性能界。",
       "reason": "标题命中无人机主题；摘要形成多重安全证据；涉及物理层安全、无人机通信、资源优化",
       "firstSeenAt": "2026-10-26T14:24:43.453Z",
-      "lastSeenAt": "2026-11-29T03:10:18.650Z",
+      "lastSeenAt": "2026-11-30T03:39:09.248Z",
       "firstSeenDate": "2026-10-26",
       "persisted": true
     },
@@ -2023,7 +2075,7 @@ window.UAV_PLS_DATA = {
       "summaryZh": "自动导读：围绕《Secrecy Rate Maximization for UAV-Mounted Six-Dimensional Movable IRS-Assisted ISAC Systems》所述无人机通信场景，重点关注保密速率、RIS/智能反射面、ISAC/通感一体展开。摘要提供了系统模型、优化方法与安全性能分析线索。建议重点阅读系统假设、威胁模型、优化算法与性能界。",
       "reason": "标题命中无人机主题；标题命中物理层安全核心主题；摘要形成多重安全证据；涉及物理层安全、无人机通信、保密速率；正式发表记录",
       "firstSeenAt": "2026-10-26T14:24:43.453Z",
-      "lastSeenAt": "2026-11-29T03:10:18.650Z",
+      "lastSeenAt": "2026-11-30T03:39:09.248Z",
       "firstSeenDate": "2026-10-26",
       "persisted": true
     },
@@ -2068,7 +2120,7 @@ window.UAV_PLS_DATA = {
       "reason": "标题命中无人机主题；标题命中物理层安全核心主题；摘要形成多重安全证据；涉及物理层安全、无人机通信、隐蔽通信；正式发表记录",
       "firstSeenAt": "2026-11-03T23:14:36.738Z",
       "firstSeenDate": "2026-11-04",
-      "lastSeenAt": "2026-11-29T03:10:18.650Z",
+      "lastSeenAt": "2026-11-30T03:39:09.248Z",
       "persisted": true
     },
     {
@@ -2112,7 +2164,7 @@ window.UAV_PLS_DATA = {
       "reason": "标题命中无人机主题；标题命中物理层安全核心主题；涉及物理层安全、无人机通信、主动干扰；正式发表记录",
       "firstSeenAt": "2026-11-03T23:14:36.738Z",
       "firstSeenDate": "2026-11-04",
-      "lastSeenAt": "2026-11-29T03:10:18.650Z",
+      "lastSeenAt": "2026-11-30T03:39:09.248Z",
       "persisted": true
     },
     {
@@ -2155,7 +2207,7 @@ window.UAV_PLS_DATA = {
       "summaryZh": "自动导读：围绕《Covertness Recovery in Multi-RAT UAV Swarms Under Post-Detection Threat Escalation via Lifelong Reinforcement...》所述无人机通信场景，重点关注隐蔽通信、主动干扰、资源优化展开。摘要提供了系统模型、优化方法与安全性能分析线索。建议重点阅读系统假设、威胁模型、优化算法与性能界。",
       "reason": "标题命中无人机主题；标题命中物理层安全核心主题；摘要形成多重安全证据；涉及物理层安全、无人机通信、隐蔽通信；正式发表记录",
       "firstSeenAt": "2026-11-14T23:06:09.544Z",
-      "lastSeenAt": "2026-11-29T03:10:18.650Z",
+      "lastSeenAt": "2026-11-30T03:39:09.248Z",
       "firstSeenDate": "2026-11-15",
       "persisted": true
     },
@@ -2196,7 +2248,7 @@ window.UAV_PLS_DATA = {
       "summaryZh": "自动导读：围绕《UAV-Enabled Covert Communication Against Cooperative Detection Under Nakagami-m Channel》所述无人机通信场景，重点关注隐蔽通信、轨迹/功率优化展开。摘要提供了系统模型、优化方法与安全性能分析线索。建议重点阅读系统假设、威胁模型、优化算法与性能界。",
       "reason": "标题命中无人机主题；标题命中物理层安全核心主题；摘要形成多重安全证据；涉及物理层安全、无人机通信、隐蔽通信；正式发表记录",
       "firstSeenAt": "2026-10-26T14:29:38.473Z",
-      "lastSeenAt": "2026-11-29T03:10:18.650Z",
+      "lastSeenAt": "2026-11-30T03:39:09.248Z",
       "firstSeenDate": "2026-10-26",
       "persisted": true
     },
@@ -2239,7 +2291,7 @@ window.UAV_PLS_DATA = {
       "summaryZh": "自动导读：围绕《Bursty Covert Communication in Finite-Buffer UAV Relay Networks for Autonomous Vehicular Systems》所述无人机通信场景，重点关注隐蔽通信、窃听/安全中断展开。摘要提供了系统模型、优化方法与安全性能分析线索。建议重点阅读系统假设、威胁模型、优化算法与性能界。",
       "reason": "标题命中无人机主题；标题命中物理层安全核心主题；摘要形成多重安全证据；涉及物理层安全、无人机通信、隐蔽通信；正式发表记录",
       "firstSeenAt": "2026-11-03T23:14:36.738Z",
-      "lastSeenAt": "2026-11-29T03:10:18.650Z",
+      "lastSeenAt": "2026-11-30T03:39:09.248Z",
       "firstSeenDate": "2026-11-04",
       "persisted": true
     },
@@ -2286,7 +2338,7 @@ window.UAV_PLS_DATA = {
       "reason": "标题命中无人机主题；摘要形成多重安全证据；涉及物理层安全、无人机通信、保密速率；正式发表记录",
       "firstSeenAt": "2026-10-26T14:29:38.473Z",
       "firstSeenDate": "2026-10-26",
-      "lastSeenAt": "2026-11-29T03:10:18.650Z",
+      "lastSeenAt": "2026-11-30T03:39:09.248Z",
       "persisted": true
     },
     {
@@ -2327,7 +2379,7 @@ window.UAV_PLS_DATA = {
       "summaryZh": "自动导读：围绕《Cooperative multi-agent DRL-based robust secure transmission in UAV-assisted HetNets》所述无人机通信场景，重点关注轨迹/功率优化展开。摘要提供了系统模型、优化方法与安全性能分析线索。建议重点阅读系统假设、威胁模型、优化算法与性能界。",
       "reason": "标题命中无人机主题；摘要形成多重安全证据；涉及物理层安全、无人机通信、轨迹/功率优化；正式发表记录",
       "firstSeenAt": "2026-10-26T14:24:43.453Z",
-      "lastSeenAt": "2026-11-29T03:10:18.650Z",
+      "lastSeenAt": "2026-11-30T03:39:09.248Z",
       "firstSeenDate": "2026-10-26",
       "persisted": true
     },
@@ -2370,7 +2422,7 @@ window.UAV_PLS_DATA = {
       "summaryZh": "自动导读：围绕《Secrecy Energy Efficiency Maximization for RIS-Assisted UAV Communications via Joint 3D Trajectory and Passiv...》所述无人机通信场景，重点关注RIS/智能反射面、资源优化、轨迹/功率优化展开。摘要提供了系统模型、优化方法与安全性能分析线索。建议重点阅读系统假设、威胁模型、优化算法与性能界。",
       "reason": "标题命中无人机主题；摘要形成多重安全证据；涉及物理层安全、无人机通信、RIS/智能反射面；正式发表记录",
       "firstSeenAt": "2026-11-03T23:14:36.738Z",
-      "lastSeenAt": "2026-11-29T03:10:18.650Z",
+      "lastSeenAt": "2026-11-30T03:39:09.248Z",
       "firstSeenDate": "2026-11-04",
       "persisted": true
     },
@@ -2416,7 +2468,7 @@ window.UAV_PLS_DATA = {
       "summaryZh": "自动导读：围绕《RIS-assisted ISAC against heterogeneous malicious entities in low-altitude environments》所述无人机通信场景，重点关注主动干扰、RIS/智能反射面、ISAC/通感一体展开。摘要提供了系统模型、优化方法与安全性能分析线索。建议重点阅读系统假设、威胁模型、优化算法与性能界。",
       "reason": "标题命中无人机主题；摘要形成多重安全证据；涉及物理层安全、无人机通信、主动干扰；正式发表记录",
       "firstSeenAt": "2026-10-26T14:24:43.453Z",
-      "lastSeenAt": "2026-11-29T03:10:18.650Z",
+      "lastSeenAt": "2026-11-30T03:39:09.248Z",
       "firstSeenDate": "2026-10-26",
       "persisted": true
     },
@@ -2458,7 +2510,7 @@ window.UAV_PLS_DATA = {
       "summaryZh": "自动导读：围绕《Utility Maximization Integrating Secrecy, Energy Consumption, and Latency for UAV-Assisted MEC Systems via Du...》所述无人机通信场景，重点关注保密速率、轨迹/功率优化、窃听/安全中断展开。摘要提供了系统模型、优化方法与安全性能分析线索。建议重点阅读系统假设、威胁模型、优化算法与性能界。",
       "reason": "标题命中无人机主题；摘要形成多重安全证据；涉及物理层安全、无人机通信、保密速率；正式发表记录",
       "firstSeenAt": "2026-10-26T14:29:38.473Z",
-      "lastSeenAt": "2026-11-29T03:10:18.650Z",
+      "lastSeenAt": "2026-11-30T03:39:09.248Z",
       "firstSeenDate": "2026-10-26",
       "persisted": true
     },
@@ -2501,7 +2553,7 @@ window.UAV_PLS_DATA = {
       "reason": "标题命中无人机主题；摘要形成多重安全证据；涉及物理层安全、无人机通信、隐蔽通信；正式发表记录",
       "firstSeenAt": "2026-10-26T14:29:38.473Z",
       "firstSeenDate": "2026-10-26",
-      "lastSeenAt": "2026-11-29T03:10:18.650Z",
+      "lastSeenAt": "2026-11-30T03:39:09.248Z",
       "persisted": true
     },
     {
@@ -2548,7 +2600,7 @@ window.UAV_PLS_DATA = {
       "reason": "标题命中无人机主题；摘要形成多重安全证据；涉及物理层安全、无人机通信、保密速率；正式发表记录",
       "firstSeenAt": "2026-10-26T14:29:38.473Z",
       "firstSeenDate": "2026-10-26",
-      "lastSeenAt": "2026-11-29T03:10:18.650Z",
+      "lastSeenAt": "2026-11-30T03:39:09.248Z",
       "persisted": true
     },
     {
@@ -2591,7 +2643,7 @@ window.UAV_PLS_DATA = {
       "reason": "标题命中无人机主题；摘要形成多重安全证据；涉及物理层安全、无人机通信、保密速率；正式发表记录",
       "firstSeenAt": "2026-10-26T14:24:43.453Z",
       "firstSeenDate": "2026-10-26",
-      "lastSeenAt": "2026-11-29T03:10:18.650Z",
+      "lastSeenAt": "2026-11-30T03:39:09.248Z",
       "persisted": true
     },
     {
@@ -2634,7 +2686,7 @@ window.UAV_PLS_DATA = {
       "reason": "标题命中无人机主题；摘要形成多重安全证据；涉及物理层安全、无人机通信、资源优化",
       "firstSeenAt": "2026-10-26T14:29:38.473Z",
       "firstSeenDate": "2026-10-26",
-      "lastSeenAt": "2026-11-29T03:10:18.650Z",
+      "lastSeenAt": "2026-11-30T03:39:09.248Z",
       "persisted": true
     },
     {
@@ -2671,7 +2723,7 @@ window.UAV_PLS_DATA = {
       "summaryZh": "自动导读：围绕《A Hybrid Explainable AI Framework for Multi-Class Anomaly and Intrusion Detection in UAV and Industrial IoT N...》所述无人机通信场景，重点关注NOMA展开。摘要提供了系统模型、优化方法与安全性能分析线索。建议重点阅读系统假设、威胁模型、优化算法与性能界。",
       "reason": "标题命中无人机主题；涉及物理层安全、无人机通信、NOMA；正式发表记录",
       "firstSeenAt": "2026-10-26T14:32:30.151Z",
-      "lastSeenAt": "2026-11-29T03:10:18.650Z",
+      "lastSeenAt": "2026-11-30T03:39:09.248Z",
       "firstSeenDate": "2026-10-26",
       "persisted": true
     },
@@ -2689,7 +2741,7 @@ window.UAV_PLS_DATA = {
         "PAN Gaofeng"
       ],
       "publishedAt": "2026-08-25",
-      "updatedAt": "2026-11-24",
+      "updatedAt": "2026-11-29",
       "source": "OpenAlex",
       "sources": [
         "OpenAlex",
@@ -2720,7 +2772,7 @@ window.UAV_PLS_DATA = {
       "summaryZh": "自动导读：围绕《Resource allocation for secure dual-UAV-assisted ISAC system》所述无人机通信场景，重点关注保密速率、主动干扰、ISAC/通感一体展开。摘要提供了系统模型、优化方法与安全性能分析线索。建议重点阅读系统假设、威胁模型、优化算法与性能界。",
       "reason": "标题命中无人机主题；摘要形成多重安全证据；涉及物理层安全、无人机通信、保密速率；正式发表记录",
       "firstSeenAt": "2026-10-26T14:29:38.473Z",
-      "lastSeenAt": "2026-11-29T03:10:18.650Z",
+      "lastSeenAt": "2026-11-30T03:39:09.248Z",
       "firstSeenDate": "2026-10-26",
       "persisted": true
     },
@@ -2765,7 +2817,7 @@ window.UAV_PLS_DATA = {
       "reason": "标题命中无人机主题；标题命中物理层安全核心主题；摘要形成多重安全证据；涉及物理层安全、无人机通信、隐蔽通信；正式发表记录",
       "firstSeenAt": "2026-10-26T14:29:38.473Z",
       "firstSeenDate": "2026-10-26",
-      "lastSeenAt": "2026-11-29T03:10:18.650Z",
+      "lastSeenAt": "2026-11-30T03:39:09.248Z",
       "persisted": true
     },
     {
@@ -2806,7 +2858,7 @@ window.UAV_PLS_DATA = {
       "summaryZh": "自动导读：围绕《Gbps-rate sub-noise free-space optical communication using optical frequency comb diversity》所述无人机通信场景，重点关注隐蔽通信展开。摘要提供了系统模型、优化方法与安全性能分析线索。建议重点阅读系统假设、威胁模型、优化算法与性能界。",
       "reason": "摘要形成多重安全证据；涉及物理层安全、无人机通信、隐蔽通信；正式发表记录",
       "firstSeenAt": "2026-10-26T14:29:38.473Z",
-      "lastSeenAt": "2026-11-29T03:10:18.650Z",
+      "lastSeenAt": "2026-11-30T03:39:09.248Z",
       "firstSeenDate": "2026-10-26",
       "persisted": true
     },
@@ -2854,7 +2906,7 @@ window.UAV_PLS_DATA = {
       "reason": "摘要形成多重安全证据；涉及物理层安全、无人机通信、保密速率",
       "firstSeenAt": "2026-10-27T23:02:27.372Z",
       "firstSeenDate": "2026-10-28",
-      "lastSeenAt": "2026-11-29T03:10:18.650Z",
+      "lastSeenAt": "2026-11-30T03:39:09.248Z",
       "persisted": true
     },
     {
@@ -2899,7 +2951,7 @@ window.UAV_PLS_DATA = {
       "summaryZh": "自动导读：围绕《DRL-Based Secure Transmission for Rotatable Antenna-Enabled Low-Altitude ISAC Systems》所述无人机通信场景，重点关注保密速率、ISAC/通感一体、轨迹/功率优化展开。摘要提供了系统模型、优化方法与安全性能分析线索。建议重点阅读系统假设、威胁模型、优化算法与性能界。",
       "reason": "标题命中无人机主题；摘要形成多重安全证据；涉及物理层安全、无人机通信、保密速率",
       "firstSeenAt": "2026-10-26T14:29:38.473Z",
-      "lastSeenAt": "2026-11-29T03:10:18.650Z",
+      "lastSeenAt": "2026-11-30T03:39:09.248Z",
       "firstSeenDate": "2026-10-26",
       "persisted": true
     },
@@ -2943,7 +2995,7 @@ window.UAV_PLS_DATA = {
       "summaryZh": "自动导读：围绕《Flying Reconfigurable Intelligent Surfaces for 6G: Enhancing Physical Layer Security in Low-Altitude Wireless...》所述无人机通信场景，重点关注RIS/智能反射面、ISAC/通感一体展开。摘要提供了系统模型、优化方法与安全性能分析线索。建议重点阅读系统假设、威胁模型、优化算法与性能界。",
       "reason": "标题命中无人机主题；标题命中物理层安全核心主题；涉及物理层安全、无人机通信、RIS/智能反射面；正式发表记录",
       "firstSeenAt": "2026-10-30T23:05:07.826Z",
-      "lastSeenAt": "2026-11-29T03:10:18.650Z",
+      "lastSeenAt": "2026-11-30T03:39:09.248Z",
       "firstSeenDate": "2026-10-31",
       "persisted": true
     },
@@ -2983,7 +3035,7 @@ window.UAV_PLS_DATA = {
       "summaryZh": "自动导读：围绕《Robust Beamforming for Physical-Layer Security in RIS-Assisted UAV Networks》所述无人机通信场景，重点关注保密速率、RIS/智能反射面、轨迹/功率优化展开。摘要提供了系统模型、优化方法与安全性能分析线索。建议重点阅读系统假设、威胁模型、优化算法与性能界。",
       "reason": "标题命中无人机主题；标题命中物理层安全核心主题；摘要形成多重安全证据；涉及物理层安全、无人机通信、保密速率；正式发表记录",
       "firstSeenAt": "2026-10-26T14:24:43.453Z",
-      "lastSeenAt": "2026-11-29T03:10:18.650Z",
+      "lastSeenAt": "2026-11-30T03:39:09.248Z",
       "firstSeenDate": "2026-10-26",
       "persisted": true
     },
@@ -3031,7 +3083,7 @@ window.UAV_PLS_DATA = {
       "reason": "标题命中无人机主题；摘要形成多重安全证据；涉及物理层安全、无人机通信、保密速率",
       "firstSeenAt": "2026-10-27T23:02:27.372Z",
       "firstSeenDate": "2026-10-28",
-      "lastSeenAt": "2026-11-29T03:10:18.650Z",
+      "lastSeenAt": "2026-11-30T03:39:09.248Z",
       "persisted": true
     },
     {
@@ -3076,7 +3128,7 @@ window.UAV_PLS_DATA = {
       "summaryZh": "自动导读：围绕《Deep Reinforcement Learning for Cognitive Time-Division Joint SAR and Secure Communications》所述无人机通信场景，重点关注保密速率、主动干扰、ISAC/通感一体展开。摘要提供了系统模型、优化方法与安全性能分析线索。建议重点阅读系统假设、威胁模型、优化算法与性能界。",
       "reason": "摘要形成多重安全证据；涉及物理层安全、无人机通信、保密速率",
       "firstSeenAt": "2026-10-27T23:02:27.372Z",
-      "lastSeenAt": "2026-11-29T03:10:18.650Z",
+      "lastSeenAt": "2026-11-30T03:39:09.248Z",
       "firstSeenDate": "2026-10-28",
       "persisted": true
     },
@@ -3119,7 +3171,7 @@ window.UAV_PLS_DATA = {
       "summaryZh": "自动导读：围绕《Digital Twin Enabled Simultaneous Learning and Modeling for UAV-assisted Secure Communications with Eavesdrop...》所述无人机通信场景，重点关注主动干扰、轨迹/功率优化展开。摘要提供了系统模型、优化方法与安全性能分析线索。建议重点阅读系统假设、威胁模型、优化算法与性能界。",
       "reason": "标题命中无人机主题；标题命中物理层安全核心主题；涉及物理层安全、无人机通信、主动干扰",
       "firstSeenAt": "2026-10-27T23:02:27.372Z",
-      "lastSeenAt": "2026-11-29T03:10:18.650Z",
+      "lastSeenAt": "2026-11-30T03:39:09.248Z",
       "firstSeenDate": "2026-10-28",
       "persisted": true
     },
@@ -3163,7 +3215,7 @@ window.UAV_PLS_DATA = {
       "summaryZh": "自动导读：围绕《Secure Rate-Splitting and RIS Beamforming with Untrusted Energy Harvesting Receivers》所述无人机通信场景，重点关注保密速率、RIS/智能反射面、NOMA展开。摘要提供了系统模型、优化方法与安全性能分析线索。建议重点阅读系统假设、威胁模型、优化算法与性能界。",
       "reason": "摘要形成多重安全证据；涉及物理层安全、无人机通信、保密速率",
       "firstSeenAt": "2026-10-27T23:02:27.372Z",
-      "lastSeenAt": "2026-11-29T03:10:18.650Z",
+      "lastSeenAt": "2026-11-30T03:39:09.248Z",
       "firstSeenDate": "2026-10-28",
       "persisted": true
     },
@@ -3205,7 +3257,7 @@ window.UAV_PLS_DATA = {
       "summaryZh": "自动导读：围绕《RHOSI: Efficient Anti-Jamming Resource Allocation with Holographic Surfaces in UAV-enabled ISAC》所述无人机通信场景，重点关注主动干扰、ISAC/通感一体、资源优化展开。摘要提供了系统模型、优化方法与安全性能分析线索。建议重点阅读系统假设、威胁模型、优化算法与性能界。",
       "reason": "标题命中无人机主题；标题命中物理层安全核心主题；涉及物理层安全、无人机通信、主动干扰",
       "firstSeenAt": "2026-10-27T23:02:27.372Z",
-      "lastSeenAt": "2026-11-29T03:10:18.650Z",
+      "lastSeenAt": "2026-11-30T03:39:09.248Z",
       "firstSeenDate": "2026-10-28",
       "persisted": true
     },
@@ -3249,7 +3301,7 @@ window.UAV_PLS_DATA = {
       "reason": "标题命中物理层安全核心主题；涉及物理层安全、无人机通信、隐蔽通信",
       "firstSeenAt": "2026-11-13T23:12:11.694Z",
       "firstSeenDate": "2026-11-14",
-      "lastSeenAt": "2026-11-29T03:10:18.650Z",
+      "lastSeenAt": "2026-11-30T03:39:09.248Z",
       "persisted": true
     },
     {
@@ -3297,7 +3349,7 @@ window.UAV_PLS_DATA = {
       "reason": "摘要形成多重安全证据；涉及物理层安全、无人机通信、保密速率",
       "firstSeenAt": "2026-10-27T23:02:27.372Z",
       "firstSeenDate": "2026-10-28",
-      "lastSeenAt": "2026-11-29T03:10:18.650Z",
+      "lastSeenAt": "2026-11-30T03:39:09.248Z",
       "persisted": true
     },
     {
@@ -3340,7 +3392,7 @@ window.UAV_PLS_DATA = {
       "reason": "标题命中无人机主题；摘要形成多重安全证据；涉及物理层安全、无人机通信、轨迹/功率优化",
       "firstSeenAt": "2026-10-27T23:02:27.372Z",
       "firstSeenDate": "2026-10-28",
-      "lastSeenAt": "2026-11-29T03:10:18.650Z",
+      "lastSeenAt": "2026-11-30T03:39:09.248Z",
       "persisted": true
     },
     {
@@ -3387,7 +3439,7 @@ window.UAV_PLS_DATA = {
       "reason": "标题命中无人机主题；标题命中物理层安全核心主题；摘要形成多重安全证据；涉及物理层安全、无人机通信、隐蔽通信",
       "firstSeenAt": "2026-10-27T23:02:27.372Z",
       "firstSeenDate": "2026-10-28",
-      "lastSeenAt": "2026-11-29T03:10:18.650Z",
+      "lastSeenAt": "2026-11-30T03:39:09.248Z",
       "persisted": true
     },
     {
@@ -3426,7 +3478,7 @@ window.UAV_PLS_DATA = {
       "summaryZh": "自动导读：围绕《Turning Threat into Opportunity: DRL-Powered Anti-Jamming via Energy Harvesting in UAV-Disrupted Channels》所述无人机通信场景，重点关注主动干扰展开。摘要提供了系统模型、优化方法与安全性能分析线索。建议重点阅读系统假设、威胁模型、优化算法与性能界。",
       "reason": "标题命中无人机主题；标题命中物理层安全核心主题；摘要形成多重安全证据；涉及物理层安全、无人机通信、主动干扰",
       "firstSeenAt": "2026-10-27T23:02:27.372Z",
-      "lastSeenAt": "2026-11-29T03:10:18.650Z",
+      "lastSeenAt": "2026-11-30T03:39:09.248Z",
       "firstSeenDate": "2026-10-28",
       "persisted": true
     },
@@ -3467,7 +3519,7 @@ window.UAV_PLS_DATA = {
       "summaryZh": "自动导读：围绕《Bayesian Active Inference for Intelligent UAV Anti-Jamming and Adaptive Trajectory Planning》所述无人机通信场景，重点关注主动干扰、轨迹/功率优化展开。摘要提供了系统模型、优化方法与安全性能分析线索。建议重点阅读系统假设、威胁模型、优化算法与性能界。",
       "reason": "标题命中无人机主题；标题命中物理层安全核心主题；涉及物理层安全、无人机通信、主动干扰",
       "firstSeenAt": "2026-10-27T23:02:27.372Z",
-      "lastSeenAt": "2026-11-29T03:10:18.650Z",
+      "lastSeenAt": "2026-11-30T03:39:09.248Z",
       "firstSeenDate": "2026-10-28",
       "persisted": true
     },
@@ -3506,7 +3558,7 @@ window.UAV_PLS_DATA = {
       "summaryZh": "自动导读：围绕《Anti-Jamming based on Null-Steering Antennas and Intelligent UAV Swarm Behavior》所述无人机通信场景，重点关注主动干扰、轨迹/功率优化展开。摘要提供了系统模型、优化方法与安全性能分析线索。建议重点阅读系统假设、威胁模型、优化算法与性能界。",
       "reason": "标题命中无人机主题；标题命中物理层安全核心主题；涉及物理层安全、无人机通信、主动干扰",
       "firstSeenAt": "2026-10-27T23:02:27.372Z",
-      "lastSeenAt": "2026-11-29T03:10:18.650Z",
+      "lastSeenAt": "2026-11-30T03:39:09.248Z",
       "firstSeenDate": "2026-10-28",
       "persisted": true
     },
@@ -3554,7 +3606,7 @@ window.UAV_PLS_DATA = {
       "reason": "标题命中无人机主题；摘要形成多重安全证据；涉及物理层安全、无人机通信、保密速率",
       "firstSeenAt": "2026-10-27T23:02:27.372Z",
       "firstSeenDate": "2026-10-28",
-      "lastSeenAt": "2026-11-29T03:10:18.650Z",
+      "lastSeenAt": "2026-11-30T03:39:09.248Z",
       "persisted": true
     },
     {
@@ -3595,7 +3647,7 @@ window.UAV_PLS_DATA = {
       "reason": "标题命中无人机主题；标题命中物理层安全核心主题；摘要形成多重安全证据；涉及物理层安全、无人机通信、隐蔽通信",
       "firstSeenAt": "2026-10-27T23:02:27.372Z",
       "firstSeenDate": "2026-10-28",
-      "lastSeenAt": "2026-11-29T03:10:18.650Z",
+      "lastSeenAt": "2026-11-30T03:39:09.248Z",
       "persisted": true
     },
     {
@@ -3640,55 +3692,7 @@ window.UAV_PLS_DATA = {
       "reason": "标题命中无人机主题；标题命中物理层安全核心主题；涉及物理层安全、无人机通信、隐蔽通信",
       "firstSeenAt": "2026-10-27T23:02:27.372Z",
       "firstSeenDate": "2026-10-28",
-      "lastSeenAt": "2026-11-29T03:10:18.650Z",
-      "persisted": true
-    },
-    {
-      "id": "p_b8bae920",
-      "title": "When UAV Swarm Meets IRS: Collaborative Secure Communications in Low-altitude Wireless Networks",
-      "abstract": "Low-altitude wireless networks (LAWNs) represent a promising architecture that integrates unmanned aerial vehicles (UAVs) as aerial nodes to provide enhanced coverage, reliability, and throughput for diverse applications. However, these networks face significant security vulnerabilities from both known and potential unknown eavesdroppers, which may threaten data confidentiality and system integrity. To solve this critical issue, we propose a novel secure communication framework for LAWNs where the selected UAVs within a swarm function as a virtual antenna array (VAA), complemented by intelligent reflecting surface (IRS) to create a robust defense against eavesdropping attacks. Specifically, we formulate a multi-objective optimization problem that simultaneously maximizes the secrecy rate while minimizing the maximum sidelobe level and total energy consumption, requiring joint optimization of UAV excitation current weights, flight trajectories, and IRS phase shifts. This problem presents significant difficulties due to the dynamic nature of the system and heterogeneous components. Thus, we first transform the problem into a heterogeneous Markov decision process (MDP). Then, we propose a heterogeneous multi-agent control approach (HMCA) that integrates a dedicated IRS control policy with a multi-agent soft actor-critic framework for UAV control, which enables coordinated operation across heterogeneous network elements. Simulation results show that the proposed HMCA achieves superior performance compared to baseline approaches in terms of secrecy rate improvement, sidelobe suppression, and energy efficiency. Furthermore, we find that the collaborative and passive beamforming synergy between VAA and IRS creates robust security guarantees when the number of UAVs increases.",
-      "authors": [
-        "Jiahui Li",
-        "Xinyue Liang",
-        "Geng Sun",
-        "Hui Kang",
-        "Jiacheng Wang",
-        "Dusit Niyato",
-        "Shiwen Mao",
-        "Abbas Jamalipour"
-      ],
-      "publishedAt": "2025-10-25",
-      "updatedAt": "2025-10-25",
-      "source": "arXiv",
-      "sources": [
-        "arXiv"
-      ],
-      "sourceType": "preprint",
-      "venue": "arXiv",
-      "primaryCategory": "cs.NI",
-      "arxivId": "2510.22117",
-      "doi": "",
-      "url": "https://arxiv.org/abs/2510.22117v1",
-      "openAccessUrl": "https://arxiv.org/abs/2510.22117v1",
-      "citations": 0,
-      "isPreprint": true,
-      "isOpenAccess": true,
-      "accepted": true,
-      "score": 16.5,
-      "tags": [
-        "物理层安全",
-        "无人机通信",
-        "保密速率",
-        "RIS/智能反射面",
-        "资源优化",
-        "轨迹/功率优化",
-        "窃听/安全中断"
-      ],
-      "summaryZh": "自动导读：围绕《When UAV Swarm Meets IRS: Collaborative Secure Communications in Low-altitude Wireless Networks》所述无人机通信场景，重点关注保密速率、RIS/智能反射面、资源优化展开。摘要提供了系统模型、优化方法与安全性能分析线索。建议重点阅读系统假设、威胁模型、优化算法与性能界。",
-      "reason": "标题命中无人机主题；摘要形成多重安全证据；涉及物理层安全、无人机通信、保密速率",
-      "firstSeenAt": "2026-10-27T23:02:27.372Z",
-      "firstSeenDate": "2026-10-28",
-      "lastSeenAt": "2026-11-29T03:10:18.650Z",
+      "lastSeenAt": "2026-11-30T03:39:09.248Z",
       "persisted": true
     }
   ]

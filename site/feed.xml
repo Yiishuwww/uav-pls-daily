@@ -3,7 +3,7 @@
   <title>UAV · PLS Radar</title>
   <subtitle>物理层安全 × 无人机通信论文雷达</subtitle>
   <link href="./feed.xml" rel="self"/>
-  <updated>2026-11-29T03:10:18.650Z</updated>
+  <updated>2026-11-30T03:39:09.248Z</updated>
   <id>urn:uav-pls-radar:feed</id>
   <entry>
     <title>Joint Beamforming and Dual-UAV Trajectory Optimization for Friendly-Jamming-Assisted Covert Communications in UAV-Enabled ISAC Systems</title>
@@ -12,6 +12,14 @@
     <updated>2026-11-27T00:00:00+08:00</updated>
     <summary>自动导读：围绕《Joint Beamforming and Dual-UAV Trajectory Optimization for Friendly-Jamming-Assisted Covert Communications in...》所述无人机通信场景，重点关注隐蔽通信、主动干扰、ISAC/通感一体展开。摘要提供了系统模型、优化方法与安全性能分析线索。建议重点阅读系统假设、威胁模型、优化算法与性能界。</summary>
     <author>Wen Chen, Hang Hu, Yangchao Huang, Wei Li, Ju Liu, Lei Ni</author>
+  </entry>
+  <entry>
+    <title>Fluid Antenna-Enabled Secure UAV Communication Systems Under Uncertain Eavesdropper Locations</title>
+    <id>https://arxiv.org/abs/2611.35898v1</id>
+    <link href="https://arxiv.org/abs/2611.35898v1"/>
+    <updated>2026-11-26T00:00:00+08:00</updated>
+    <summary>自动导读：围绕《Fluid Antenna-Enabled Secure UAV Communication Systems Under Uncertain Eavesdropper Locations》所述无人机通信场景，重点关注轨迹/功率优化、窃听/安全中断展开。摘要提供了系统模型、优化方法与安全性能分析线索。建议重点阅读系统假设、威胁模型、优化算法与性能界。</summary>
+    <author>Wenchao Liu, Weijie Yuan, Jun Wu, Xuhui Zhang, Jinke Ren, Changsheng You</author>
   </entry>
   <entry>
     <title>Waveform Randomization for Secure ISAC Against Informed Eavesdroppers</title>
@@ -316,13 +324,5 @@
     <updated>2026-09-11T00:00:00+08:00</updated>
     <summary>自动导读：围绕《Multi-Beam Cooperative Time-Varying Directional Modulation for Secure Satellite Downlink Transmission to UAV ...》所述无人机通信场景，重点关注保密速率、轨迹/功率优化展开。摘要提供了系统模型、优化方法与安全性能分析线索。建议重点阅读系统假设、威胁模型、优化算法与性能界。</summary>
     <author>Bin Qi, Jianxiong Pan, Linan Wang, Yanxue Zhang, Ruilang Li, Neng Ye</author>
-  </entry>
-  <entry>
-    <title>Robust Full-Space Security for UAV-Mounted Multifunctional RIS-Aided Networks With Uncertain Eavesdropper Location</title>
-    <id>https://doi.org/10.1109/jiot.2026.3732498</id>
-    <link href="https://doi.org/10.1109/jiot.2026.3732498"/>
-    <updated>2026-09-10T00:00:00+08:00</updated>
-    <summary>自动导读：围绕《Robust Full-Space Security for UAV-Mounted Multifunctional RIS-Aided Networks With Uncertain Eavesdropper Loc...》所述无人机通信场景，重点关注主动干扰、RIS/智能反射面、轨迹/功率优化展开。摘要提供了系统模型、优化方法与安全性能分析线索。建议重点阅读系统假设、威胁模型、优化算法与性能界。</summary>
-    <author>Zecheng Wang, Yuyang Peng, Mohammad Meraj Mirza, Fawaz AL-Hazemi, Juho Lee</author>
   </entry>
 </feed>
