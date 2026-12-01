@@ -3,7 +3,7 @@
   <title>UAV · PLS Radar</title>
   <subtitle>物理层安全 × 无人机通信论文雷达</subtitle>
   <link href="./feed.xml" rel="self"/>
-  <updated>2026-11-30T03:39:09.248Z</updated>
+  <updated>2026-12-01T11:07:35.181Z</updated>
   <id>urn:uav-pls-radar:feed</id>
   <entry>
     <title>Joint Beamforming and Dual-UAV Trajectory Optimization for Friendly-Jamming-Assisted Covert Communications in UAV-Enabled ISAC Systems</title>
@@ -100,6 +100,14 @@
     <updated>2026-11-01T00:00:00+08:00</updated>
     <summary>自动导读：围绕《Three-Timescale Covert Communications for Fluid Antenna Empowered Low-Altitude ISAC Systems》所述无人机通信场景，重点关注隐蔽通信、ISAC/通感一体展开。当前来源未提供摘要，建议通过原文进一步核验研究问题与结论。建议重点阅读系统假设、威胁模型、优化算法与性能界。</summary>
     <author>Yimei Han, Zhiquan Bai, Hongwu Liu, Kyung Sup Kwak</author>
+  </entry>
+  <entry>
+    <title>UAV Mounted MF-IRSs for Covert Communications: A Convex and Multi-Agent DRL Combined Approach</title>
+    <id>https://doi.org/10.1016/j.jfranklin.2026.109305</id>
+    <link href="https://doi.org/10.1016/j.jfranklin.2026.109305"/>
+    <updated>2026-11-01T00:00:00+08:00</updated>
+    <summary>自动导读：围绕《UAV Mounted MF-IRSs for Covert Communications: A Convex and Multi-Agent DRL Combined Approach》所述无人机通信场景，重点关注隐蔽通信展开。当前来源未提供摘要，建议通过原文进一步核验研究问题与结论。建议重点阅读系统假设、威胁模型、优化算法与性能界。</summary>
+    <author>Bojiang Hou, Xiaoyu Ren, Yan Weisheng, Shouxu Zhang, Ang Gao</author>
   </entry>
   <entry>
     <title>A robust constrained reinforcement learning framework for UAV-assisted secure relay communications</title>
@@ -316,13 +324,5 @@
     <updated>2026-09-11T00:00:00+08:00</updated>
     <summary>自动导读：围绕《Deep Reinforcement Learning for Semantic Secure Energy Efficiency Optimization in IRS-Assisted UAV Communicat...》所述无人机通信场景，重点关注RIS/智能反射面、资源优化、轨迹/功率优化展开。摘要提供了系统模型、优化方法与安全性能分析线索。建议重点阅读系统假设、威胁模型、优化算法与性能界。</summary>
     <author>Xiang Ji, Shuomin Sun, Haofei Wang, Peng Liu, Wanming Hao</author>
-  </entry>
-  <entry>
-    <title>Multi-Beam Cooperative Time-Varying Directional Modulation for Secure Satellite Downlink Transmission to UAV Swarms</title>
-    <id>https://doi.org/10.3390/drones10090690</id>
-    <link href="https://doi.org/10.3390/drones10090690"/>
-    <updated>2026-09-11T00:00:00+08:00</updated>
-    <summary>自动导读：围绕《Multi-Beam Cooperative Time-Varying Directional Modulation for Secure Satellite Downlink Transmission to UAV ...》所述无人机通信场景，重点关注保密速率、轨迹/功率优化展开。摘要提供了系统模型、优化方法与安全性能分析线索。建议重点阅读系统假设、威胁模型、优化算法与性能界。</summary>
-    <author>Bin Qi, Jianxiong Pan, Linan Wang, Yanxue Zhang, Ruilang Li, Neng Ye</author>
   </entry>
 </feed>
